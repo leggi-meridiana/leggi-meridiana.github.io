@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="it" data-modo="chiuso">
+<head>
+<meta charset="utf-8">
+<title>Meridiana</title>
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="description" content="Il giornale dei mercati che pesa le notizie, le spiega e poi controlla come è andata.">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data:; connect-src 'self'; manifest-src 'self'; worker-src 'self'; form-action 'self'; base-uri 'none'">
+<meta name="referrer" content="no-referrer">
+<meta name="robots" content="noindex,nofollow">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" type="image/png" href="icone/192.png">
+<link rel="apple-touch-icon" href="icone/180.png">
+<meta name="apple-mobile-web-app-title" content="Meridiana">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="theme-color" media="(prefers-color-scheme:light)" content="#ffffff">
+<meta name="theme-color" media="(prefers-color-scheme:dark)" content="#101517">
+<link rel="preload" href="caratteri/newsreader.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="stile.css">
+</head>
+<body>
+<a class="salta" href="#contenuto">Vai al contenuto</a>
+<header id="testa">
+  <a class="marchio" href="#oggi"><svg viewBox="0 0 28 28" width="26" height="26" aria-hidden="true"><path d="M3 20a11 11 0 0 1 22 0" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M1 20h26" stroke="currentColor" stroke-width="1.6"/><circle cx="19.5" cy="10.6" r="4" fill="var(--sole)"/></svg><span>Meridiana</span></a>
+  <nav id="nav" aria-label="Sezioni"></nav>
+</header>
+<main id="contenuto" tabindex="-1"><p class="attesa">Apro l’edizione…</p></main>
+<dialog id="scelte" aria-label="La tua edizione"></dialog>
+<div id="bolla" role="status" hidden></div>
+<script src="sito.js"></script>
+<script src="chat.js"></script>
+<script src="app.js"></script>
+<script src="colloquio.js"></script>
+</body>
+</html>
