@@ -235,6 +235,8 @@ html.fermo{overflow:hidden}
 #stai{display:flex;align-items:center;justify-content:space-between;gap:12px;font-size:14px;color:var(--tenue)}#stai span{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}#stai b{font-weight:500;color:var(--ink)}#stai .link{flex:none}
 #scrivi{display:flex;gap:8px}#scrivi .btn{width:48px;padding:0;border-radius:24px}#scrivi input{border-radius:24px;padding-inline:17px;min-height:48px}
 @media(min-width:900px){#chiama{bottom:26px;right:26px}#foglio{inset:0 0 0 auto;width:420px;max-height:none;height:auto;border-radius:0;border-top:0;border-left:1px solid var(--riga);box-shadow:-8px 0 30px #0001}#foglio footer{padding-bottom:16px}}
+.verifica{margin:26px 0;padding:18px 20px;background:var(--velo);border-radius:4px;display:grid;gap:8px}.verifica h2{margin:0!important;font-size:21px}
+.verifica p{margin:0!important}
 
 /* solo fuori da Claude */
 @font-face{font-family:Newsreader;font-style:normal;font-display:swap;font-weight:200 800;src:url(caratteri/newsreader.woff2) format("woff2")}
